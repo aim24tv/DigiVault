@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>JavaGoat - Premium Courses</title>
+    <title>DigiVault - Premium Courses</title>
     <link rel="icon" href="data:,">
     
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -92,7 +92,7 @@
 <body>
     <header>
         <div class="container">
-            <a onclick="navigate('home')" class="site-title"><i class="fa-solid fa-code"></i> JavaGoat</a>
+            <a onclick="navigate('home')" class="site-title"><i class="fa-solid fa-code"></i> DigiVault</a>
             <ul class="desktop-nav">
                 <li><a onclick="navigate('home')">Home</a></li>
                 <li><a onclick="navigate('cart')">Cart (<span id="d-cart">0</span>)</a></li>
@@ -111,7 +111,7 @@
         <!-- ================= VIEW: HOME ================= -->
         <div id="view-home" class="view-section active">
             <div class="hero">
-                <h2>Master Code.<br>Unleash the Goat.</h2>
+                <h2>Master Code.<br>Unleash the DigiVault.</h2>
                 <p>Download exclusive PDF guides. No fluff, just pure programming power.</p>
                 <a onclick="document.getElementById('browse').scrollIntoView()" class="btn-glass">Browse Library</a>
             </div>
@@ -130,8 +130,8 @@
             <h3 class="section-title">Checkout</h3>
             <div class="admin-grid">
                 <div class="box" style="text-align:center;">
-                    <h4>Pay with JavaGoat Wallet</h4>
-                    <p style="font-size:12px; color:var(--text-light); margin:5px 0 15px;">Scan this dynamic QR code using your JavaGoat Points Wallet to auto-fill the payment details.</p>
+                    <h4>Pay with DigiVault Wallet</h4>
+                    <p style="font-size:12px; color:var(--text-light); margin:5px 0 15px;">Scan this dynamic QR code using your DigiVault Points Wallet to auto-fill the payment details.</p>
                     <img id="payment-qr" src="https://placehold.co/200x200?text=Loading+QR" style="width:200px; height:200px; border-radius:12px; margin:5px 0; object-fit:cover;">
                     <div style="font-size:24px; font-weight:800; color:var(--primary); margin-top:10px;"><span id="payment-total">0</span> Pts</div>
                 </div>
@@ -484,9 +484,9 @@
             // Generate Dynamic QR Code embedding specified JSON data
             const qrData = {
                 email: "aim24tv@gmail.com",
-                name: "java goat",
+                name: "digi vault",
                 amount: total,
-                txn_name: "Course Purchase - JavaGoat"
+                txn_name: "Course Purchase - DigiVault"
             };
             
             const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=${encodeURIComponent(JSON.stringify(qrData))}`;
